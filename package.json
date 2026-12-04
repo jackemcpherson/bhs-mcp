@@ -4,8 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "dev": "alchemy dev",
+    "plan": "alchemy plan --stage prod --no-input",
+    "deploy": "alchemy deploy --stage prod --yes --no-input",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },
@@ -13,9 +14,13 @@
     "@jackemcpherson/bhs-cli": "^2.2.3"
   },
   "devDependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.88",
     "@cloudflare/workers-types": "^5.0.0",
+    "@effect/platform-bun": "4.2.0",
+    "@effect/platform-node": "4.2.0",
+    "alchemy": "2.0.0-beta.88",
+    "effect": "4.2.0",
     "typescript": "^7.0.0",
-    "vitest": "^5.0.0",
-    "wrangler": "^4.0.0"
+    "vitest": "^5.0.0"
   }
 }
