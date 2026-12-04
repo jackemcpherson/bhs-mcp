@@ -20,10 +20,7 @@ export default Alchemy.Stack(
         date: "2026-04-01",
         flags: ["no_nodejs_compat"],
       },
-      subdomain: {
-        enabled: false,
-        previewsEnabled: false,
-      },
+      workersDev: false,
       routes: [
         {
           pattern: "bhs.jackemcpherson.com/mcp*",
